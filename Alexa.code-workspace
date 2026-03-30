@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"name": "AWS-SAM",
+			"path": "../.."
+		}
+	],
+	"launch": {
+		"configurations": [
+			{
+				"type": "aws-sam",
+				"request": "direct-invoke",
+				"name": "ALexa_SAM:HelloWorldFunction (python3.8)",
+				"invokeTarget": {
+					"target": "template",
+					"templatePath": "ALexa_SAM/template.yaml",
+					"logicalId": "HelloWorldFunction"
+				},
+				"lambda": {
+					"payload": {},
+					"environmentVariables": {}
+				}
+			}
+		]
+	}
+}
